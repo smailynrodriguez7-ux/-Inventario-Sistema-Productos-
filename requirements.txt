@@ -1,0 +1,4 @@
+streamlit==1.69.0
+reportlab==5.0.1
+zxing-cpp==3.2.2
+pillow
